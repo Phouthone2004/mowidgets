@@ -13,7 +13,7 @@ Pin a released Git tag:
 dependencies:
   mowidgets:
     git:
-      url: https://github.com/YOUR_ORG/mowidgets.git
+      url: https://github.com/Phouthone2004/mowidgets.git
       ref: v1.0.0
 ```
 
